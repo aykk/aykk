@@ -12,4 +12,4 @@ ai/ml, design, and blockchain/web3
 
 please feel free to reach out on socials or at jungmink623@gmail.com!
 
-cv + more info at https://www.andrewjungminkim.com/
+cv + more info at https://4aykk.com/
