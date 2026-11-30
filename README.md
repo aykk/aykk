@@ -1,4 +1,4 @@
-## hi, i'm andrew (정민) - @aykk
+## hi, i'm andrew (정민) - @4aykk
 
 studied computer science at virginia tech (co 2026)
 
