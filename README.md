@@ -2,9 +2,9 @@
 
 studied computer science at virginia tech (co 2026)
 
-ai/ml, design, and blockchain/web3
+enjoyer of all thing ai/ml, design, and web3
 
-9x hackathon winner, and [MLH top 50 hacker (2026)](https://top.mlh.com/2026/profiles/andrew-kim) :D
+[9x hackathon winner](https://devpost.com/aykk), and [MLH top 50 hacker (2026)](https://top.mlh.com/2026/profiles/andrew-kim) :D
 
 [my resume](https://drive.google.com/file/d/11jLUWn3AiiHMmdlxY4J-Qw52-maWOR9w/view?usp=sharing)
 
